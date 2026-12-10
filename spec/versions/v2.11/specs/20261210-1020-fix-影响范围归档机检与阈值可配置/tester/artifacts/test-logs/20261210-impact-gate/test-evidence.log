@@ -1,0 +1,411 @@
+Command: python3 <gate> spec-impact-plee8l9e  (IMPACT_SCOPE_MIN_BYTES=<unset>)
+Started_at: 2026-12-10T10:22:11+08:00
+Exit code: 1
+Output:
+❌ 报告契约/证据机检未通过（2 项），禁止结项归档：
+   - <SPEC-DIR> 内未发现任何 HTML 角色报告，请确认目录参数
+   - /tmp/spec-impact-plee8l9e/tester/artifacts/impact-scope.html:1: 缺影响范围产物 tester/artifacts/impact-scope.html（内容=影响面/必测/不测/风险）
+
+Command: python3 <gate> spec-impact-_vm43jvv  (IMPACT_SCOPE_MIN_BYTES=<unset>)
+Started_at: 2026-12-10T10:22:11+08:00
+Exit code: 1
+Output:
+❌ 报告契约/证据机检未通过（17 项），禁止结项归档：
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:version">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:spec-dir">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:category">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:role">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:mode">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:git-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:base-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:created">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:updated">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:revision">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:pr-url">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 .rk-verdict 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 .rk-meta 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 .rk-revs 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 .rk-links 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 .rk-backlinks 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: assets 相对深度应为 ../../../../../../../html-report/assets/，实得 []
+
+Command: python3 <gate> spec-impact-v0dq_bsn  (IMPACT_SCOPE_MIN_BYTES=1333)
+Started_at: 2026-12-10T10:22:11+08:00
+Exit code: 1
+Output:
+❌ 报告契约/证据机检未通过（18 项），禁止结项归档：
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:version">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:spec-dir">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:category">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:role">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:mode">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:git-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:base-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:created">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:updated">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:revision">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:pr-url">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 .rk-verdict 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 .rk-meta 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 .rk-revs 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 .rk-links 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 .rk-backlinks 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: assets 相对深度应为 ../../../../../../../html-report/assets/，实得 []
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 内容过短（<1333 bytes），影响范围/必测/不测需写实
+
+Command: python3 <gate> spec-impact-c999ny74  (IMPACT_SCOPE_MIN_BYTES=<unset>)
+Started_at: 2026-12-10T10:22:11+08:00
+Exit code: 1
+Output:
+❌ 报告契约/证据机检未通过（18 项），禁止结项归档：
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:version">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:spec-dir">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:category">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:role">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:mode">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:git-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:base-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:created">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:updated">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:revision">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:pr-url">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 .rk-verdict 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 .rk-meta 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 .rk-revs 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 .rk-links 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 .rk-backlinks 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: assets 相对深度应为 ../../../../../../../html-report/assets/，实得 []
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 内容过短（<600 bytes），影响范围/必测/不测需写实
+
+Command: python3 <gate> spec-impact-sgsgkh2m  (IMPACT_SCOPE_MIN_BYTES=<unset>)
+Started_at: 2026-12-10T10:22:11+08:00
+Exit code: 1
+Output:
+❌ 报告契约/证据机检未通过（18 项），禁止结项归档：
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:version">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:spec-dir">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:category">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:role">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:mode">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:git-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:base-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:created">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:updated">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:revision">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:pr-url">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 .rk-verdict 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 .rk-meta 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 .rk-revs 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 .rk-links 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 .rk-backlinks 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: assets 相对深度应为 ../../../../../../../html-report/assets/，实得 []
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺少「不测」说明（明确不测范围与理由）
+
+Command: python3 <gate> spec-impact-x18j4l62  (IMPACT_SCOPE_MIN_BYTES=<unset>)
+Started_at: 2026-12-10T10:22:11+08:00
+Exit code: 1
+Output:
+❌ 报告契约/证据机检未通过（18 项），禁止结项归档：
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:version">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:spec-dir">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:category">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:role">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:mode">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:git-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:base-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:created">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:updated">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:revision">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:pr-url">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 .rk-verdict 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 .rk-meta 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 .rk-revs 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 .rk-links 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 .rk-backlinks 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: assets 相对深度应为 ../../../../../../../html-report/assets/，实得 []
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺小节锚点 id="must-test"
+
+Command: python3 <gate> spec-impact-8bw9suq4  (IMPACT_SCOPE_MIN_BYTES=<unset>)
+Started_at: 2026-12-10T10:22:11+08:00
+Exit code: 1
+Output:
+❌ 报告契约/证据机检未通过（19 项），禁止结项归档：
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:type">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:version">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:spec-dir">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:category">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:role">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:mode">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:git-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:base-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:created">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:updated">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:revision">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:pr-url">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 .rk-verdict 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 .rk-meta 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 .rk-revs 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 .rk-links 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 .rk-backlinks 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: assets 相对深度应为 ../../../../../../../html-report/assets/，实得 []
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:type" content="impact-scope">
+
+Command: python3 <gate> spec-impact-0x0yp_gt  (IMPACT_SCOPE_MIN_BYTES=abc)
+Started_at: 2026-12-10T10:22:11+08:00
+Exit code: 1
+Output:
+❌ 报告契约/证据机检未通过（17 项），禁止结项归档：
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:version">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:spec-dir">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:category">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:role">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:mode">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:git-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:base-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:created">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:updated">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:revision">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:pr-url">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 .rk-verdict 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 .rk-meta 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 .rk-revs 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 .rk-links 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 .rk-backlinks 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: assets 相对深度应为 ../../../../../../../html-report/assets/，实得 []
+
+Command: grep -c ## 可配置项与环境变量 README.md
+Started_at: 2026-12-10T10:22:11+08:00
+Exit code: 0
+Output:
+1
+
+Command: grep -c IMPACT_SCOPE_MIN_BYTES README.md
+Started_at: 2026-12-10T10:22:11+08:00
+Exit code: 0
+Output:
+5
+
+Command: grep -n ^\*\*版本\*\*: 2\.11\.1$ README.md
+Started_at: 2026-12-10T10:22:11+08:00
+Exit code: 0
+Output:
+1338:**版本**: 2.11.1
+
+Command: grep -n ^\*\*最后更新\*\*: 2026-12-10$ README.md
+Started_at: 2026-12-10T10:22:11+08:00
+Exit code: 0
+Output:
+1339:**最后更新**: 2026-12-10
+
+Command: git log --oneline -6
+Started_at: 2026-12-10T10:22:11+08:00
+Exit code: 0
+Output:
+aa24b15 Merge pull request #21 from HHU3637kr/fix/changelog-v2111-scope
+34d7cf9 docs(readme): 修正 v2.11.1 条目对业务仓模板的描述
+9824444 Merge pull request #20 from HHU3637kr/docs/readme-changelog-2111
+3ea941b docs(readme): 更新日志补 v2.11.1 并刷新版本/最后更新
+97de15d Merge pull request #19 from HHU3637kr/feat/readme-impact-scope-config
+fed7804 docs(readme): 增加 IMPACT_SCOPE_MIN_BYTES 配置说明
+
+Command: python3 <gate> spec-impact-plee8l9e  (IMPACT_SCOPE_MIN_BYTES=<unset>)
+Started_at: 2026-12-10T10:22:11+08:00
+Exit code: 1
+Output:
+❌ 报告契约/证据机检未通过（2 项），禁止结项归档：
+   - <SPEC-DIR> 内未发现任何 HTML 角色报告，请确认目录参数
+   - /tmp/spec-impact-plee8l9e/tester/artifacts/impact-scope.html:1: 缺影响范围产物 tester/artifacts/impact-scope.html（内容=影响面/必测/不测/风险）
+Command: python3 <gate> spec-impact-_vm43jvv  (IMPACT_SCOPE_MIN_BYTES=<unset>)
+Started_at: 2026-12-10T10:22:11+08:00
+Exit code: 1
+Output:
+❌ 报告契约/证据机检未通过（17 项），禁止结项归档：
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:version">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:spec-dir">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:category">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:role">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:mode">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:git-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:base-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:created">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:updated">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:revision">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:pr-url">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 .rk-verdict 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 .rk-meta 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 .rk-revs 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 .rk-links 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: 缺 .rk-backlinks 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-_vm43jvv/tester/artifacts/impact-scope.html:1: assets 相对深度应为 ../../../../../../../html-report/assets/，实得 []
+Command: python3 <gate> spec-impact-v0dq_bsn  (IMPACT_SCOPE_MIN_BYTES=1333)
+Started_at: 2026-12-10T10:22:11+08:00
+Exit code: 1
+Output:
+❌ 报告契约/证据机检未通过（18 项），禁止结项归档：
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:version">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:spec-dir">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:category">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:role">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:mode">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:git-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:base-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:created">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:updated">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:revision">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:pr-url">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 .rk-verdict 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 .rk-meta 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 .rk-revs 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 .rk-links 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 缺 .rk-backlinks 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: assets 相对深度应为 ../../../../../../../html-report/assets/，实得 []
+   - /tmp/spec-impact-v0dq_bsn/tester/artifacts/impact-scope.html:1: 内容过短（<1333 bytes），影响范围/必测/不测需写实
+Command: python3 <gate> spec-impact-c999ny74  (IMPACT_SCOPE_MIN_BYTES=<unset>)
+Started_at: 2026-12-10T10:22:11+08:00
+Exit code: 1
+Output:
+❌ 报告契约/证据机检未通过（18 项），禁止结项归档：
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:version">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:spec-dir">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:category">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:role">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:mode">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:git-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:base-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:created">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:updated">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:revision">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:pr-url">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 .rk-verdict 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 .rk-meta 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 .rk-revs 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 .rk-links 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 缺 .rk-backlinks 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: assets 相对深度应为 ../../../../../../../html-report/assets/，实得 []
+   - /tmp/spec-impact-c999ny74/tester/artifacts/impact-scope.html:1: 内容过短（<600 bytes），影响范围/必测/不测需写实
+Command: python3 <gate> spec-impact-sgsgkh2m  (IMPACT_SCOPE_MIN_BYTES=<unset>)
+Started_at: 2026-12-10T10:22:11+08:00
+Exit code: 1
+Output:
+❌ 报告契约/证据机检未通过（18 项），禁止结项归档：
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:version">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:spec-dir">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:category">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:role">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:mode">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:git-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:base-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:created">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:updated">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:revision">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:pr-url">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 .rk-verdict 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 .rk-meta 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 .rk-revs 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 .rk-links 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺 .rk-backlinks 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: assets 相对深度应为 ../../../../../../../html-report/assets/，实得 []
+   - /tmp/spec-impact-sgsgkh2m/tester/artifacts/impact-scope.html:1: 缺少「不测」说明（明确不测范围与理由）
+Command: python3 <gate> spec-impact-x18j4l62  (IMPACT_SCOPE_MIN_BYTES=<unset>)
+Started_at: 2026-12-10T10:22:11+08:00
+Exit code: 1
+Output:
+❌ 报告契约/证据机检未通过（18 项），禁止结项归档：
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:version">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:spec-dir">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:category">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:role">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:mode">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:git-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:base-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:created">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:updated">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:revision">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:pr-url">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 .rk-verdict 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 .rk-meta 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 .rk-revs 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 .rk-links 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺 .rk-backlinks 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: assets 相对深度应为 ../../../../../../../html-report/assets/，实得 []
+   - /tmp/spec-impact-x18j4l62/tester/artifacts/impact-scope.html:1: 缺小节锚点 id="must-test"
+Command: python3 <gate> spec-impact-8bw9suq4  (IMPACT_SCOPE_MIN_BYTES=<unset>)
+Started_at: 2026-12-10T10:22:11+08:00
+Exit code: 1
+Output:
+❌ 报告契约/证据机检未通过（19 项），禁止结项归档：
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:type">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:version">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:spec-dir">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:category">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:role">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:mode">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:git-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:base-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:created">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:updated">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:revision">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:pr-url">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 .rk-verdict 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 .rk-meta 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 .rk-revs 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 .rk-links 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 .rk-backlinks 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: assets 相对深度应为 ../../../../../../../html-report/assets/，实得 []
+   - /tmp/spec-impact-8bw9suq4/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:type" content="impact-scope">
+Command: python3 <gate> spec-impact-0x0yp_gt  (IMPACT_SCOPE_MIN_BYTES=abc)
+Started_at: 2026-12-10T10:22:11+08:00
+Exit code: 1
+Output:
+❌ 报告契约/证据机检未通过（17 项），禁止结项归档：
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:version">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:spec-dir">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:category">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:role">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:mode">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:git-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:base-branch">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:created">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:updated">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:revision">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 <meta name="rk:pr-url">（<head> 内补齐，Spec 级报告必填）
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 .rk-verdict 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 .rk-meta 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 .rk-revs 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 .rk-links 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: 缺 .rk-backlinks 区块（按 html-report 骨架补；rk-backlinks 只要求节存在，无对侧引用时保留空节并标（待创建））
+   - /tmp/spec-impact-0x0yp_gt/tester/artifacts/impact-scope.html:1: assets 相对深度应为 ../../../../../../../html-report/assets/，实得 []
+Command: grep -c ## 可配置项与环境变量 README.md
+Started_at: 2026-12-10T10:22:11+08:00
+Exit code: 0
+Output:
+1
+Command: grep -c IMPACT_SCOPE_MIN_BYTES README.md
+Started_at: 2026-12-10T10:22:11+08:00
+Exit code: 0
+Output:
+5
+Command: grep -n ^\*\*版本\*\*: 2\.11\.1$ README.md
+Started_at: 2026-12-10T10:22:11+08:00
+Exit code: 0
+Output:
+1338:**版本**: 2.11.1
+Command: grep -n ^\*\*最后更新\*\*: 2026-12-10$ README.md
+Started_at: 2026-12-10T10:22:11+08:00
+Exit code: 0
+Output:
+1339:**最后更新**: 2026-12-10
+Command: git log --oneline -6
+Started_at: 2026-12-10T10:22:11+08:00
+Exit code: 0
+Output:
+aa24b15 Merge pull request #21 from HHU3637kr/fix/changelog-v2111-scope
+34d7cf9 docs(readme): 修正 v2.11.1 条目对业务仓模板的描述
+9824444 Merge pull request #20 from HHU3637kr/docs/readme-changelog-2111
+3ea941b docs(readme): 更新日志补 v2.11.1 并刷新版本/最后更新
+97de15d Merge pull request #19 from HHU3637kr/feat/readme-impact-scope-config
+fed7804 docs(readme): 增加 IMPACT_SCOPE_MIN_BYTES 配置说明
+
+
+Summary: 8/8 cases passed, overall=PASS
+Started_at: 2026-12-10T10:22:11+08:00
