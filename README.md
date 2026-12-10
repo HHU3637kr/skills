@@ -783,7 +783,7 @@ R&K Flow 的**报告类产物统一用 HTML 承载**，格式契约见 `html-rep
 
 | 变量 | 默认值 | 作用 | 生效位置 |
 |---|---|---|---|
-| `IMPACT_SCOPE_MIN_BYTES` | `600` | `tester/artifacts/impact-scope.html` 的最小体积（字节）；低于该值视为空壳，归档机检报错 | `spec-end/SKILL.md` 的「报告契约与测试证据机检」（归档前执行） |
+| `IMPACT_SCOPE_MIN_BYTES` | `600` | `tester/impact-scope.html` 的最小体积（字节）；低于该值视为空壳，归档机检报错 | `spec-end/SKILL.md` 的「报告契约与测试证据机检」（归档前执行） |
 
 使用示例：
 
@@ -1347,7 +1347,7 @@ created: YYYY-MM-DD
 
 > 安全整改类 Spec 收尾时，影响范围常散落在验收矩阵和口头说明里，测试不知道“测哪里、不测哪里”。本版把影响范围变成归档前置产物，并把严格度做成可配置，避免误伤小 Spec。
 
-- **归档机检新增影响范围产物**：`spec-end` 的报告契约机检要求 `tester/artifacts/impact-scope.html` 存在，含 `rk:type=impact-scope`、`impact-scope/must-test/not-test/risks` 四锚点与「不测」说明；缺失即阻断归档。
+- **归档机检新增影响范围产物**：`spec-end` 的报告契约机检要求 `tester/impact-scope.html` 存在，含 `rk:type=impact-scope`、`impact-scope/must-test/not-test/risks` 四锚点与「不测」说明；缺失即阻断归档。
 - **体积下限可配置**：默认 600 bytes，可用 `IMPACT_SCOPE_MIN_BYTES` 覆盖（非法值回退 600），用法见「可配置项与环境变量」。
 - **说明与配置文档**：README 新增「可配置项与环境变量」一节（默认值、覆盖方式、非法值回退与生效环境）；判据细节以 `spec-end/SKILL.md` 为准。
 
