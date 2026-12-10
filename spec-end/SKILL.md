@@ -249,7 +249,7 @@ print("✅ AWR 结构缺口检查通过 (0 Blocking Gaps)")'; then
 **报告契约与测试证据机检（Report Contract & Evidence Gate）**：
 零缺口门禁只管 AWR 结构，不管产物形态。以下机检覆盖 html-report 契约与 tdd-discipline 证据三要素，与零缺口门禁同为归档前置硬门禁（依据 2026-09-22 四场景并发实测：tech 7/7 报告违约、debt 7/7 缺反链+11 处行内样式、3/4 场景证据缺退出码/时间戳；本仓历史交付物中亦有同类先例，如 20260917-1600 Spec 的 test-report 8 处行内样式、20260916-2200 tech Spec 全部报告缺 manifest 脚本——全部由此类机检捕获）。
 
-同一机检同时要求 `tester/artifacts/impact-scope.html`（影响面/必测/不测/风险四锚点），缺失或结构不符即阻断归档。
+同一机检同时要求 `tester/impact-scope.html`（影响面/必测/不测/风险四锚点），缺失或结构不符即阻断归档。
 
 范围声明：**本门禁只扫描本次收尾的 `<SPEC-DIR>`**，历史归档 Spec 的既有偏差不追溯、不阻断；修历史报告属另一件工作，不在本门禁职责内。另注意本门禁只能校验产物**形态**，无法识别事后补写的伪造证据行——产出时效约束（证据必须由测试运行自身产出、禁止手写补写）仍以 `spec-execute/references/tdd-discipline.md` 为准。
 
@@ -304,9 +304,9 @@ for root, _, files in os.walk(spec_dir):
 if html_count == 0:
     violations.append("<SPEC-DIR> 内未发现任何 HTML 角色报告，请确认目录参数")
 # 影响范围产物：安全类/对外契约类以及所有新归档 Spec 必填（四锚点 + 类型标记）
-impact = os.path.join(spec_dir, "tester", "artifacts", "impact-scope.html")
+impact = os.path.join(spec_dir, "tester", "impact-scope.html")
 if not os.path.isfile(impact):
-    violations.append(f"{impact}:1: 缺影响范围产物 tester/artifacts/impact-scope.html（内容=影响面/必测/不测/风险）")
+    violations.append(f"{impact}:1: 缺影响范围产物 tester/impact-scope.html（内容=影响面/必测/不测/风险）")
 else:
     it = open(impact, encoding="utf-8", errors="replace").read()
     if 'content="impact-scope"' not in it:
