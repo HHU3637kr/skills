@@ -314,6 +314,10 @@ else:
     for anchor in ("impact-scope", "must-test", "not-test", "risks"):
         if f'id="{anchor}"' not in it:
             violations.append(f'{impact}:1: 缺小节锚点 id="{anchor}"')
+    if len(it.encode("utf-8")) < 800:
+        violations.append(f"{impact}:1: 内容过短（<800 bytes），影响范围/必测/不测需写实")
+    if "不测" not in it:
+        violations.append(f'{impact}:1: 缺少「不测」说明（明确不测范围与理由）')
 # 测试证据三要素（tdd-discipline：缺退出码或缺时间戳的证据视为无效）
 for base in ("tester/artifacts", "executor/artifacts"):
     d = os.path.join(spec_dir, base)
