@@ -243,6 +243,19 @@
   &lt;/tbody&gt;
 &lt;/table&gt;
 
+&lt;h3&gt;3.5 设计原则检查（五问）&lt;/h3&gt;
+&lt;p&gt;逐条回答；不适用时写「不适用」并说明原因；偏离须给出理由与回收计划。&lt;/p&gt;
+&lt;table&gt;
+  &lt;thead&gt;&lt;tr&gt;&lt;th&gt;问题（原则）&lt;/th&gt;&lt;th&gt;结论&lt;/th&gt;&lt;th&gt;依据 / 偏离登记&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;本次改动的变化点是否只有一个变更理由（SRP）&lt;/td&gt;&lt;td&gt;{通过|偏离|不适用}&lt;/td&gt;&lt;td&gt;&lt;span class="rk-ref"&gt;file:line&lt;/span&gt;；{偏离原因与回收计划}&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;新增类型/渠道需改几处既有分发（OCP）&lt;/td&gt;&lt;td&gt;{通过|偏离|不适用}&lt;/td&gt;&lt;td&gt;{分发点 file:line；超过 1 处说明扩展点问题}&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;实现是否守住接口契约：异常、返回语义、空值（LSP）&lt;/td&gt;&lt;td&gt;{通过|偏离|不适用}&lt;/td&gt;&lt;td&gt;{契约差异与证据}&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;依赖方向是否由外向内、外部 SDK 是否隔离（DIP）&lt;/td&gt;&lt;td&gt;{通过|偏离|不适用}&lt;/td&gt;&lt;td&gt;{分层路径 / 适配器位置}&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;模式引入是否有可度量收益、能否用更简方案（模式使用约束）&lt;/td&gt;&lt;td&gt;{通过|偏离|不适用}&lt;/td&gt;&lt;td&gt;{收益说明；为模式而模式记偏离}&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
 &lt;h2&gt;4. 问题清单&lt;/h2&gt;
 &lt;table&gt;
   &lt;thead&gt;&lt;tr&gt;&lt;th&gt;严重度&lt;/th&gt;&lt;th&gt;问题&lt;/th&gt;&lt;th&gt;Spec 位置&lt;/th&gt;&lt;th&gt;代码位置&lt;/th&gt;&lt;th&gt;复现依据 / 探针&lt;/th&gt;&lt;th&gt;修复建议&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
@@ -397,7 +410,7 @@
 
 &lt;h2&gt;3. 详细检查结果&lt;/h2&gt;
 &lt;p&gt;章节结构与新功能审查一致：3.1 功能完成度（&lt;code&gt;rk-cal ok&lt;/code&gt; 已完成含「验证产物」列 / &lt;code&gt;rk-cal risk&lt;/code&gt; 未完成 /
-&lt;code&gt;rk-cal warn&lt;/code&gt; 不符项 + 额外项）、3.2 数据模型、3.3 API 接口、3.4 测试；每个检查项都带
+&lt;code&gt;rk-cal warn&lt;/code&gt; 不符项 + 额外项）、3.2 数据模型、3.3 API 接口、3.4 测试、3.5 回归检查、3.6 设计原则检查；每个检查项都带
 &lt;code&gt;Spec 位置&lt;/code&gt; 与 &lt;span class="rk-ref"&gt;file:line&lt;/span&gt; 代码位置。&lt;/p&gt;
 
 &lt;h3&gt;3.5 回归检查（更新审查特有）&lt;/h3&gt;
@@ -408,6 +421,19 @@
   &lt;/tbody&gt;
 &lt;/table&gt;
 &lt;div class="rk-cal warn"&gt;&lt;div class="t"&gt;注意&lt;/div&gt;&lt;p&gt;{更新引入的兼容性风险或需人工验证的场景}&lt;/p&gt;&lt;/div&gt;
+
+&lt;h3&gt;3.6 设计原则检查（五问）&lt;/h3&gt;
+&lt;p&gt;逐条回答；不适用时写「不适用」并说明原因；偏离须给出理由与回收计划。&lt;/p&gt;
+&lt;table&gt;
+  &lt;thead&gt;&lt;tr&gt;&lt;th&gt;问题（原则）&lt;/th&gt;&lt;th&gt;结论&lt;/th&gt;&lt;th&gt;依据 / 偏离登记&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;本次改动的变化点是否只有一个变更理由（SRP）&lt;/td&gt;&lt;td&gt;{通过|偏离|不适用}&lt;/td&gt;&lt;td&gt;&lt;span class="rk-ref"&gt;file:line&lt;/span&gt;；{偏离原因与回收计划}&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;新增类型/渠道需改几处既有分发（OCP）&lt;/td&gt;&lt;td&gt;{通过|偏离|不适用}&lt;/td&gt;&lt;td&gt;{分发点 file:line；超过 1 处说明扩展点问题}&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;实现是否守住接口契约：异常、返回语义、空值（LSP）&lt;/td&gt;&lt;td&gt;{通过|偏离|不适用}&lt;/td&gt;&lt;td&gt;{契约差异与证据}&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;依赖方向是否由外向内、外部 SDK 是否隔离（DIP）&lt;/td&gt;&lt;td&gt;{通过|偏离|不适用}&lt;/td&gt;&lt;td&gt;{分层路径 / 适配器位置}&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;模式引入是否有可度量收益、能否用更简方案（模式使用约束）&lt;/td&gt;&lt;td&gt;{通过|偏离|不适用}&lt;/td&gt;&lt;td&gt;{收益说明；为模式而模式记偏离}&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
 
 &lt;h2&gt;4. 问题清单&lt;/h2&gt;
 &lt;table&gt;
