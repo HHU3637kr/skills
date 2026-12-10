@@ -777,6 +777,35 @@ R&K Flow 的**报告类产物统一用 HTML 承载**，格式契约见 `html-rep
 > - **多义表达**：用户表达可能有多种理解
 > - **大范围影响**：任务影响范围较大
 
+## 可配置项与环境变量
+
+目前只有一个可选配置，用于调整**归档机检**的严格度；不设置时使用默认值，行为与旧版一致。
+
+| 变量 | 默认值 | 作用 | 生效位置 |
+|---|---|---|---|
+| `IMPACT_SCOPE_MIN_BYTES` | `600` | `tester/artifacts/impact-scope.html` 的最小体积（字节）；低于该值视为空壳，归档机检报错 | `spec-end/SKILL.md` 的「报告契约与测试证据机检」（归档前执行） |
+
+使用示例：
+
+```bash
+# 业务项目较复杂、影响范围描述较长时，可提高下限防止漏写
+export IMPACT_SCOPE_MIN_BYTES=1200
+# 短小但完整的 Spec 被误伤时，可降低下限（例如 400）
+export IMPACT_SCOPE_MIN_BYTES=400
+```
+
+```powershell
+# Windows PowerShell
+$env:IMPACT_SCOPE_MIN_BYTES = "1200"
+```
+
+说明：
+
+- 仅影响 `impact-scope.html` 的**体积**判据；`rk:type=impact-scope`、四锚点（`impact-scope` / `must-test` / `not-test` / `risks`）与「不测」说明仍为硬性要求，不可通过变量关闭。
+- 非法值（非整数）自动回退为 `600`，不会让门禁失效。
+- 变量需在**运行 `spec-end` 的那个 shell / Agent 运行时环境**中设置；不同项目可在其初始化脚本或 shell profile 中固定。
+- 历史归档 Spec 不受影响，机检只在收尾时扫描当前 `<SPEC-DIR>`。
+
 ## 完整工作流示例
 
 ### 示例：使用 Agent Teams 实现「专业评价 Agent」
