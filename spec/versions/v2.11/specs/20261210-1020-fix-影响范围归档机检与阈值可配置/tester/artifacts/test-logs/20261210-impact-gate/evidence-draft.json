@@ -1,0 +1,14 @@
+{
+ "command": "python3 spec/versions/v2.11/specs/20261210-1020-fix-影响范围归档机检与阈值可配置/tester/artifacts/test-logs/20261210-impact-gate/gate_probe.py",
+ "evidence_type": "verification_report",
+ "external_key": "WORK-IMPACT-20261210/evidence/impact-gate",
+ "level": "locally_verified",
+ "locator": "spec/versions/v2.11/specs/20261210-1020-fix-影响范围归档机检与阈值可配置/tester/artifacts/test-logs/20261210-impact-gate/completion-report.json",
+ "scope": [
+  "WORK-IMPACT-20261210"
+ ],
+ "sha256": "a45f151a23b06c67217e40aa94929fc77f90ce5f1e1d550ad20445953536db18",
+ "source_sha": "aa24b15dd18343ad6d5bbcffc790aceea3b411b4",
+ "summary": "spec-end impact-scope 归档机检 8/8 用例 PASS；README 配置说明与 v2.11.1 版本同步校验通过",
+ "verified_at": 1796869345398
+}

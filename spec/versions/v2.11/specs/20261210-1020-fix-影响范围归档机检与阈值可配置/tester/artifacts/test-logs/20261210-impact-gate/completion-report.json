@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "work_item": "WORK-IMPACT-20261210",
+ "source_sha": "aa24b15dd18343ad6d5bbcffc790aceea3b411b4",
+ "command": "python3 spec/versions/v2.11/specs/20261210-1020-fix-影响范围归档机检与阈值可配置/tester/artifacts/test-logs/20261210-impact-gate/gate_probe.py",
+ "scope": [
+  "WORK-IMPACT-20261210"
+ ],
+ "verified_at": 1796869345398,
+ "checks": [
+  {
+   "name": "impact-scope-gate-cases",
+   "passed": true,
+   "details": "提取 spec-end/SKILL.md 内嵌机检真实代码，在一次性 SPEC-DIR 上跑 8 个用例：缺文件/1033B 默认通过/阈值 1333 拦截/390B 拦截/无不测/缺 must-test 锚点/缺 rk:type/非法 env 回退，8/8 PASS；HTML 骨架等通用契约 violation 已排除在 impact 判定外。证据 test-evidence.log 含每段 Command/Started_at/Exit code。",
+   "criteria": [
+    "spec-end/SKILL.md 内嵌机检在 impact-scope.html 缺失、缺 rk:type=impact-scope、缺 impact-scope/must-test/not-test/risks 任一锚点或缺「不测」说明时均输出对应 violation（实测 5/5 命中），全部满足且体积达标时 impact 相关 violation 为 0",
+    "体积下限默认 600 bytes，可由环境变量 IMPACT_SCOPE_MIN_BYTES 覆盖；实测 1033 bytes 文件默认通过、阈值设为 1333 时报「内容过短」，390 bytes 文件默认报错，非法值 abc 回退 600 后通过"
+   ]
+  },
+  {
+   "name": "readme-config-and-version",
+   "passed": true,
+   "details": "README 含「可配置项与环境变量」一级标题与 IMPACT_SCOPE_MIN_BYTES 说明；版本 2.11.1、最后更新 2026-12-10、更新日志 v2.11.1 条目均命中；PR #18/#19/#20/#21 已合并（aa24b15）。",
+   "criteria": [
+    "README 含「可配置项与环境变量」节（IMPACT_SCOPE_MIN_BYTES、默认 600、bash/PowerShell 示例、非法值回退），且版本=2.11.1、最后更新=2026-12-10 与更新日志 v2.11.1 条目一致"
+   ]
+  }
+ ]
+}

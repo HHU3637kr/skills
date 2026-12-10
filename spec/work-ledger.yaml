@@ -97,3 +97,16 @@ work_items:
     "summary": "需求对齐确认（v2.11/fix/serial/gated），分支 fix/spec-20260923-skill-routing-boundary 与 Spec 骨架已建"
     "evidence": ["spec/versions/v2.11/specs/20260923-1335-fix-Skill路由边界句修补/tester/artifacts/test-logs/20260923-route-bench/completion-report.json"]
     "verification": {"evidence_level":"locally_verified"}
+  - id: WORK-IMPACT-20261210
+    title: spec-end 影响范围归档机检落地与体积阈值可配置
+    status: completed
+    goal: rk-flow-core
+    spec_dir: spec/versions/v2.11/specs/20261210-1020-fix-影响范围归档机检与阈值可配置
+    acceptance:
+      - "spec-end/SKILL.md 内嵌机检在 impact-scope.html 缺失、缺 rk:type=impact-scope、缺 impact-scope/must-test/not-test/risks 任一锚点或缺「不测」说明时均输出对应 violation（实测 5/5 命中），全部满足且体积达标时 impact 相关 violation 为 0"
+      - "体积下限默认 600 bytes，可由环境变量 IMPACT_SCOPE_MIN_BYTES 覆盖；实测 1033 bytes 文件默认通过、阈值设为 1333 时报「内容过短」，390 bytes 文件默认报错，非法值 abc 回退 600 后通过"
+      - "README 含「可配置项与环境变量」节（IMPACT_SCOPE_MIN_BYTES、默认 600、bash/PowerShell 示例、非法值回退），且版本=2.11.1、最后更新=2026-12-10 与更新日志 v2.11.1 条目一致"
+    next_action: 已完工：机检 8/8 用例 PASS，PR #18/#19/#20/#21 已合并，README 配置说明与 v2.11.1 同步，awr doctor 0 findings
+    "summary": "impact-scope 归档机检（含可配置体积阈值 IMPACT_SCOPE_MIN_BYTES 默认 600）与 README 配置/版本说明落地，证据锚定 aa24b15"
+    "evidence": ["spec/versions/v2.11/specs/20261210-1020-fix-影响范围归档机检与阈值可配置/tester/artifacts/test-logs/20261210-impact-gate/completion-report.json"]
+    "verification": {"evidence_level":"locally_verified"}
