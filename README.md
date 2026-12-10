@@ -1349,7 +1349,7 @@ created: YYYY-MM-DD
 
 - **归档机检新增影响范围产物**：`spec-end` 的报告契约机检要求 `tester/artifacts/impact-scope.html` 存在，含 `rk:type=impact-scope`、`impact-scope/must-test/not-test/risks` 四锚点与「不测」说明；缺失即阻断归档。
 - **体积下限可配置**：默认 600 bytes，可用 `IMPACT_SCOPE_MIN_BYTES` 覆盖（非法值回退 600），用法见「可配置项与环境变量」。
-- **配套模板与说明**：业务仓的 plan 模板增加「影响范围（必填）」、测试清单增加「影响范围与不测」，并附门禁说明文档。
+- **说明与配置文档**：README 新增「可配置项与环境变量」一节（默认值、覆盖方式、非法值回退与生效环境）；判据细节以 `spec-end/SKILL.md` 为准。
 
 ### v2.11.0 (2026-11-21)
 
