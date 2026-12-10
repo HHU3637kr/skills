@@ -88,6 +88,7 @@ AWR 状态机与结构一致性检查：
 ### 步骤 6：审查报告要求
 - 撰写报告前先读 `html-report` skill，确认最新的骨架、修订规范和禁止事项
 - 元信息与正文模板详见 [references/review-template.html](references/review-template.html)
+- 必须完成「设计原则检查（五问）」小节（SRP / OCP / LSP / DIP / 模式使用约束），不适用时写明原因；偏离须给出理由与回收计划
 - 每个检查项必须标注具体的 Spec 位置和代码位置，代码位置写成 `<span class="rk-ref">src/x.ts:88</span>`
 - 审查结果用 `rk-cal` 组件标注：`ok` 已完成 / `risk` 未完成或严重不符 / `warn` 不符项与需关注风险 / `key` 关键决策
 - 结论块用 `<section class="rk-verdict is-pass|is-fail">`，与 `rk:result`（`通过`/`需修复`/`严重不符`）保持一致
